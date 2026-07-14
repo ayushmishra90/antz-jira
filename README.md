@@ -1,3 +1,9 @@
+Three things which I would Improve.
+
+1. More focus on finding works related to my assignment.
+2. Understanding of internal working of everything I commit.
+3. Finding Improvements in the current project.
+
 # Ticket System (Golang)
 
 A small backend service for a ticket system. Users can register, log in, create
